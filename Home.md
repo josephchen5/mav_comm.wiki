@@ -5,7 +5,7 @@ This package is part of Robot OS (ROS), and provides a set of typedef's that all
 
 * CMake Warning 
 ![CMake Warning](https://github.com/josephchen5/mav_comm/blob/master/image/Screenshot%20from%202018-03-25%2008-47-23.png)
-
+[ref](https://stackoverflow.com/questions/5922016/cmake-cant-find-eigen3)
 1. ~/catkin_ws/src/mav_comm/mav_msgs/CMakeLists.txt
 2. ~/catkin_ws/src/mav_comm/planning_msgs
 * ok
